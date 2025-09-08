@@ -1,0 +1,16 @@
+{
+    "name": "Nikhil Bhutani",
+    "tagline": "Web Developer | Designer | Creator (Nirmata)",
+    "projects": [
+      {
+        "title": "Project One",
+        "description": "A cool web app.",
+        "link": "https://example.com/project-one"
+      },
+      {
+        "title": "Project Two",
+        "description": "Another awesome thing.",
+        "link": "https://example.com/project-two"
+      }
+    ]
+}  

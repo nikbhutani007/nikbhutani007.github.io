@@ -1,0 +1,47 @@
+body.light {
+    background: #f4f4f4;
+    color: #333;
+  }
+  
+  body.dark {
+    background: #121212;
+    color: #eee;
+  }
+  
+  header {
+    padding: 2rem;
+    text-align: center;
+  }
+  
+  body.light header {
+    background: #222;
+    color: white;
+  }
+  
+  body.dark header {
+    background: #333;
+    color: #fff;
+  }
+  
+  main {
+    padding: 2rem;
+  }
+  
+  .project {
+    background: inherit;
+    border: 1px solid #ccc;
+    padding: 1rem;
+    margin-bottom: 1rem;
+    border-radius: 5px;
+  }
+  
+  .project a {
+    color: #007bff;
+    text-decoration: none;
+  }
+  
+  .theme-toggle {
+    margin-bottom: 1rem;
+    padding: 0.5rem 1rem;
+    cursor: pointer;
+  }  
