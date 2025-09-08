@@ -1,16 +1,65 @@
 {
-    "name": "Nikhil Bhutani",
-    "tagline": "Web Developer | Designer | Creator (Nirmāta)",
-    "projects": [
-      {
-        "title": "Project One",
-        "description": "A cool web app.",
-        "link": "https://example.com/project-one"
-      },
-      {
-        "title": "Project Two",
-        "description": "Another awesome thing.",
-        "link": "https://example.com/project-two"
-      }
-    ]
-}  
+  "name": "Nikhil Bhutani",
+  "tagline": "NetSuite Developer | Integration Specialist | Team Lead",
+  "about": "Experienced NetSuite Software Developer with over 10 years of expertise in designing, developing, and deploying dynamic web and client-server applications. Skilled in SuiteScript, SuiteTalk, SuiteBundle, SDF, JavaScript, and Advanced PDF Templates. Proven ability to deliver scalable, efficient, and high-performing solutions across diverse industries.",
+  "experience": [
+    {
+      "role": "Team Lead / Project Lead",
+      "company": "Lirik Infotech Private Limited",
+      "duration": "May 2022 – Present",
+      "description": "Led multiple NetSuite implementations, enhanced SuiteApp features, implemented SuiteBilling, and integrated Salesforce via Celigo. Collaborated with WMS, Mulesoft, and Boomi teams for cross-platform integrations."
+    },
+    {
+      "role": "Sr. Software Engineer / Team Lead",
+      "company": "Chetu India Private Limited",
+      "duration": "Jul 2019 – Apr 2022",
+      "description": "Supported US-based clients with NetSuite implementations, SuiteApp development, and integrations including Fraud Check, AP Gateway, and Salesforce via Celigo."
+    },
+    {
+      "role": "Software Engineer / Sr. Software Engineer",
+      "company": "Inoday Consultancy Services",
+      "duration": "May 2018 – Jun 2019",
+      "description": "Worked with clients in jewelry, medical, and Salesforce domains. Developed NetSuite customizations and integrations while mastering SuiteScript."
+    },
+    {
+      "role": "Software Engineer",
+      "company": "Cognizant Technology Solutions",
+      "duration": "Jun 2015 – Mar 2018",
+      "description": "Modernized legacy ASP websites to .NET, enhanced OPSCAN systems, and improved healthcare data workflows using C# and Crystal Reports."
+    }
+  ],
+  "education": [
+    {
+      "degree": "B.E. in Computer Science",
+      "institution": "Indraprastha University (GGSIPU)",
+      "year": "2017 – 2021"
+    },
+    {
+      "degree": "High School & Senior Secondary",
+      "institution": "DAV Public School, Sreshtha Vihar (CBSE)",
+      "year": "Completed"
+    }
+  ],
+  "skills": [
+    "NetSuite", "SuiteScript 1.0 & 2.x", "SuiteTalk", "SuiteFlow",
+    "SuiteBundle", "SDF", "JavaScript", "jQuery", "Freemarker",
+    "Celigo", "Boomi", "Mulesoft", ".NET", "C#", "Crystal Reports"
+  ],
+  "projects": [
+    {
+      "title": "BFN SuiteApp Enhancement",
+      "description": "Enhanced SuiteApp features for client-specific needs including billing workflows and integrations.",
+      "link": "#"
+    },
+    {
+      "title": "Salesforce Integration via Celigo",
+      "description": "Built scalable flows between NetSuite and Salesforce using Celigo iPaaS.",
+      "link": "#"
+    },
+    {
+      "title": "Legacy ASP Modernization",
+      "description": "Migrated six classic ASP websites to .NET framework for a US healthcare provider.",
+      "link": "#"
+    }
+  ]
+}

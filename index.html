@@ -2,7 +2,7 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <title>My Portfolio</title>
+    <title>Nikhil Bhutani | Portfolio</title>
     <link rel="stylesheet" href="style.css" />
     <script
       crossorigin
@@ -27,18 +27,6 @@
         );
       }
 
-      function Project({ title, description, link }) {
-        return (
-          <div className="project">
-            <h3>{title}</h3>
-            <p>{description}</p>
-            <a href={link} target="_blank">
-              View Project
-            </a>
-          </div>
-        );
-      }
-
       function ThemeToggle({ theme, setTheme }) {
         const isLight = theme === "light";
         return (
@@ -51,18 +39,104 @@
         );
       }
 
+      function About({ text }) {
+        return (
+          <section>
+            <h2>About Me</h2>
+            <p>{text}</p>
+          </section>
+        );
+      }
+
+      function Experience({ items }) {
+        return (
+          <section>
+            <h2>Experience</h2>
+            {items.map((exp, i) => (
+              <div key={i} className="experience">
+                <h3>
+                  {exp.role} @ {exp.company}
+                </h3>
+                <p>
+                  <strong>{exp.duration}</strong>
+                </p>
+                <p>{exp.description}</p>
+              </div>
+            ))}
+          </section>
+        );
+      }
+
+      function Education({ items }) {
+        return (
+          <section>
+            <h2>Education</h2>
+            {items.map((edu, i) => (
+              <div key={i} className="education">
+                <h3>{edu.degree}</h3>
+                <p>
+                  {edu.institution} ({edu.year})
+                </p>
+              </div>
+            ))}
+          </section>
+        );
+      }
+
+      function Skills({ items }) {
+        return (
+          <section>
+            <h2>Skills</h2>
+            <ul className="skills">
+              {items.map((skill, i) => (
+                <li key={i}>{skill}</li>
+              ))}
+            </ul>
+          </section>
+        );
+      }
+
+      function Project({ title, description, link }) {
+        return (
+          <div className="project">
+            <h3>{title}</h3>
+            <p>{description}</p>
+            <a href={link} target="_blank">
+              View Project
+            </a>
+          </div>
+        );
+      }
+
       function Portfolio({ data, theme, setTheme }) {
         return (
           <main>
             <ThemeToggle theme={theme} setTheme={setTheme} />
             <Header name={data.name} tagline={data.tagline} />
+            <ResumeDownload />
+            <About text={data.about} />
+            <Experience items={data.experience} />
+            <Education items={data.education} />
+            <Skills items={data.skills} />
             <section>
               <h2>Projects</h2>
-              {data.projects.map((proj, i) => (
-                <Project key={i} {...proj} />
-              ))}
+              <div className="project-list">
+                {data.projects.map((proj, i) => (
+                  <Project key={i} {...proj} />
+                ))}
+              </div>
             </section>
           </main>
+        );
+      }
+
+      function ResumeDownload() {
+        return (
+          <section className="resume-download">
+            <a href="resume.pdf" download className="download-button">
+              📄 Download Resume
+            </a>
+          </section>
         );
       }
 
