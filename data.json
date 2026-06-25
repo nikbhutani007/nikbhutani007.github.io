@@ -30,18 +30,18 @@
   ],
   "education": [
     {
-      "degree": "B.E. in Computer Science",
-      "institution": "Indraprastha University (GGSIPU)",
-      "year": "2017 – 2021"
+      "degree": "B.E. in Electrical and Electronics",
+      "institution": "Guru Gobind Singh Indraprastha University",
+      "year": "2010 – 2014"
     },
     {
       "degree": "High School & Senior Secondary",
       "institution": "DAV Public School, Sreshtha Vihar (CBSE)",
-      "year": "Completed"
+      "year": "2010"
     }
   ],
   "skills": [
-    "NetSuite", "SuiteScript 1.0 & 2.x", "SuiteTalk", "SuiteFlow",
+    "Project Management", "NetSuite", "SuiteScript 1.0 & 2.x", "SuiteTalk", "SuiteFlow",
     "SuiteBundle", "SDF", "JavaScript", "jQuery", "Freemarker",
     "Celigo", "Boomi", "Mulesoft", ".NET", "C#", "Crystal Reports"
   ],
